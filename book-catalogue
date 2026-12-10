@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="bccatalogue.xsl"?>
+<table>
+	<name>Book Catalogue</name>
+	<headers>
+	<column>Author</column>
+	<column>Title</column>
+	<column>Genre</column>
+	<column>Price</column>
+	<column>Publish_Date</column>
+	<column>Description</column>
+	</headers>
+	<catalog>
+		<rows>
+			<row>
+				<book isbn="978-0593189597">
+					<author>Lockwood, Patricia</author>
+					<title>No One Is Talking About This</title>
+					<genre>Creative Non-Fiction</genre>
+					<price>$10.08</price>
+					<publish_date>2022-02-15</publish_date>
+					<description>A love letter to the endless scroll and a profound, modern meditation on love, language, and human connection.</description>
+				</book>
+			</row>
+			<row>
+				<book isbn="978-0316525220">
+					<author>Shane, Janelle</author>
+					<title>You Look Like a Thing and I Love You</title>
+					<genre>Non-Fiction</genre>
+					<price>$12.11</price>
+					<publish_date>2021-02-23</publish_date>
+					<description>Shane shows how these machines learn, fail, adapt-and how they reflect both the best and worst of humanity.</description>
+				</book>
+			</row>
+			<row>
+				<book isbn="978-0802149398">
+					<author>Winterson, Jeannette</author>
+					<title>Frankissstein</title>
+					<genre>Fiction</genre>
+					<price>$11.36</price>
+					<publish_date>2020-09-22</publish_date>
+					<description>An audacious love story that weaves together disparate lives into an exploration of transhumanism, artificial intelligence, and queer love.</description>
+				</book>
+			</row>
+		</rows>
+	</catalog>
+</table>
